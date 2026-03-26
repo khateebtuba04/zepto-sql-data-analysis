@@ -60,7 +60,9 @@ The dataset represents an e-commerce inventory system where each row corresponds
 
 ## 📷 Sample Output
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/14fffc55-b981-4cf4-a6c7-e5bd3d385f00" />
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43e3b031-d4e4-4b16-b6e6-5135ebc58eb9" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f0ef6ca8-0b78-4510-8d0f-1ae8b03657a0" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e38c5b5-12ca-4dc7-b925-506f108a4b4a" />
 
 ## 💡 Key Learnings
 - Writing complex SQL queries using joins and aggregations
